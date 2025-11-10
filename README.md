@@ -34,7 +34,7 @@ The dataset contains information such as:
 - **Owner**  
 - **Selling_Price** (target variable)  
 
-🗂️ *Dataset Source:* Kaggle Car Data (or custom CSV file)  
+🗂️ *Dataset Source:* Kaggle Car Data set
 
 ---
 
@@ -68,7 +68,7 @@ The dataset contains information such as:
 | Linear Regression  | 0.87     |
 | Lasso Regression   | 0.84    |
 
-> *(You can replace these scores with your actual results.)*
+
 
 ---
 
